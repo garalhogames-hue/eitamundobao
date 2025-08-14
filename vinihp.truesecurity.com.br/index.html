@@ -1,0 +1,157 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+<meta charset="UTF-8" />
+<title>Player Externo - Rádio HLive</title>
+<link rel="shortcut icon" href="images.habblive.com/RECEPHLV01.png" type="image/vnd.microsoft.icon" />
+<style type="text/css">@font-face {font-family:Ubuntu;font-style:normal;font-weight:400;src:url(/cf-fonts/s/ubuntu/5.0.11/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:400;src:url(/cf-fonts/s/ubuntu/5.0.11/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:400;src:url(/cf-fonts/s/ubuntu/5.0.11/greek/400/normal.woff2);unicode-range:U+0370-03FF;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:400;src:url(/cf-fonts/s/ubuntu/5.0.11/greek-ext/400/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:400;src:url(/cf-fonts/s/ubuntu/5.0.11/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:400;src:url(/cf-fonts/s/ubuntu/5.0.11/latin-ext/400/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:700;src:url(/cf-fonts/s/ubuntu/5.0.11/latin-ext/700/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:700;src:url(/cf-fonts/s/ubuntu/5.0.11/greek-ext/700/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:700;src:url(/cf-fonts/s/ubuntu/5.0.11/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:700;src:url(/cf-fonts/s/ubuntu/5.0.11/cyrillic/700/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:700;src:url(/cf-fonts/s/ubuntu/5.0.11/cyrillic-ext/700/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Ubuntu;font-style:normal;font-weight:700;src:url(/cf-fonts/s/ubuntu/5.0.11/greek/700/normal.woff2);unicode-range:U+0370-03FF;font-display:swap;}</style>
+<link rel="stylesheet" type="text/css" href="vinihp.truesecurity.com.br/radio/css/reset.css" />
+<link rel="stylesheet" type="text/css" href="vinihp.truesecurity.com.br/radio/css/style.css" />
+<link rel="stylesheet" type="text/css" href="vinihp.truesecurity.com.br/radio/css/tipped.css" />
+<script type="text/javascript">
+        function atualiza_dados(id, caminho)
+        {
+            $("#" + id).html("...");
+            $("#" + id).fadeOut(1000);
+            $("#" + id).load("/radio/status.php?ver=" + caminho);
+            $("#" + id).fadeIn(2000);
+        }
+    </script>
+</head>
+<body onload="auto()" bgcolor="#4627e3">
+<div style="display: none">
+<script type="text/javascript">
+            function auto(){
+                document.getElementById('player2').volume = 0.3;
+                atualiza_dados('locutorver','locutor');
+                atualiza_dados('programaver','programa');
+                atualiza_dados('unicosver','unicos');
+            }
+        </script>
+        
+<audio id="player2" autoplay="" preload="none" volume="1" onended="if (!window.__cfRLUnblockHandlers) return false; this.currentTime = 0;this.load()" controls="controls" src="https://sonicpanel.oficialserver.com/8342/;">
+        <source src="https://sonicpanel.oficialserver.com/8342/;type=mp3" type="audio/mpeg" />
+        <source src="https://sonicpanel.oficialserver.com/8342/;type=ogg" type="audio/ogg" />
+        <source src="https://sonicpanel.oficialserver.com/8342/;type=aacplus" />
+        <source src="https://sonicpanel.oficialserver.com/8342/;type=wav" type="audio/wav" />
+        Seu navegador não suporta o player.
+    </audio>
+
+<script type="text/javascript">
+            var stream = document.getElementById("player2");
+UpdateAudio();
+setInterval(
+    function() {
+        if (stream.duration &lt;= 0 || stream.paused) {
+            console.log("Deu play");
+            UpdateAudio();
+        }
+    }, 10000);
+
+function UpdateInfo(){
+    atualiza_dados('locutorver', 'locutor'), atualiza_dados('unicosver', 'unicos');
+    setInterval(
+        function() {
+            atualiza_dados('locutorver', 'locutor'), atualiza_dados('unicosver', 'unicos');
+        }, 60000);
+}
+
+function getVolume() {
+    alert(stream.volume);
+}
+  
+function SetVolumeLower() {
+    stream.volume -= 0.05;
+}
+  
+function SetVolumeHigher() {
+    stream.volume += 0.05;
+}
+function UpdateAudio(){
+    var update = document.getElementById('player2'); player2.src='https://sonicpanel.oficialserver.com/8342/;'; 
+    player2.load();
+    player2.play();
+    atualiza_dados('locutorver','locutor');
+    atualiza_dados('programaver','programa');
+    atualiza_dados('unicosver','unicos');            }
+        </script>
+</div>
+<div id="area_player">
+<div id="player" class="draggable ui-widget-content ui-draggable" style="left: 45%; position: relative;">
+<div class="player_min">
+<a href="https://twitter.com/Gabriel_RF01" target="_blank">
+<div class="guy tip" title=""></div>
+</a>
+<div class="txt"> Rádio</div>
+<div class="handle ui-draggable-handle"></div>
+<div class="open o-c tip" title=""></div>
+</div>
+<div class="player">
+<div class="plus tip" title="" style="cursor:pointer" onclick="if (!window.__cfRLUnblockHandlers) return false; SetVolumeHigher()"></div>
+<div class="min tip" title="" style="cursor:pointer" onclick="if (!window.__cfRLUnblockHandlers) return false; SetVolumeLower()"></div>
+<a id="playerButton" data-enable="1">
+<div class="play pause tip" title="" style="cursor:pointer"></div>
+</a>
+<a href="https://habblive.in/" onclick="if (!window.__cfRLUnblockHandlers) return false; window.open(this.href,'targetWindow',&#10;                                       'toolbar=no, location=no, status=no, menubar=no, scrollbars=yes, resizable=no, width=275, height=260');&#10;                                       return false;">
+                    <div class="orders tip" title="" style="cursor:pointer"></div> 
+                </a>
+				<a onclick="if (!window.__cfRLUnblockHandlers) return false; UpdateAudio()">
+                    <div class="update tip" title="" style="cursor:pointer"></div>
+                </a>
+<div class="separa"></div>
+<div class="info locutor tip" title="">
+<a href="#" onclick="if (!window.__cfRLUnblockHandlers) return false; atualiza_dados('locutorver','locutor')"><span id="locutorver" style="display: inline;">Radio Habblive</span></a>
+</div>
+<div class="info room tip" title="">
+<a href="#" onclick="if (!window.__cfRLUnblockHandlers) return false; atualiza_dados('programaver','programa')"><span id="programaver" style="display: inline;">Hlive Hits</span></a>
+</div>
+<div class="info listeners tip" title="">
+<a href="#" onclick="if (!window.__cfRLUnblockHandlers) return false; atualiza_dados('unicosver','unicos')"><span id="unicosver" style="display: inline;">64</span> Ouvintes</a>
+</div>
+<div class="close o-c tip" title=""></div>
+<a href="https://habblive.in/" target="_blank">
+                    <div class="site tip" title="" style="cursor:pointer"></div>
+                </a>
+<div class="handle tip ui-draggable-handle" title=""></div>
+</div>
+</div>
+</div>
+<script src="code.jquery.com/jquery-1.12.4.js" type="text/javascript"></script>
+<script src="code.jquery.com/ui/1.12.0/jquery-ui.js" type="text/javascript"></script>
+<script src="vinihp.truesecurity.com.br/radio/js/tipped.js" type="text/javascript"></script>
+<script src="vinihp.truesecurity.com.br/radio/js/player1.js" type="text/javascript"></script>
+<script type="text/javascript">
+        $(document).ready(function ()
+        {
+            $(document).on("click", "#playerButton", function ()
+            {
+                if ($("#playerButton").attr('data-enable') == 0)
+                {
+                    document.getElementById('player2').muted = false;
+                    $("#playerButton").attr('data-enable', '1');
+                }
+                else
+                {
+                    document.getElementById('player2').muted = true;
+                    $("#playerButton").attr('data-enable', '0');
+                }
+            });
+        });
+    </script>
+<script defer="" src="static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;228b3f44f5af48fc8a3eca8886e137f5&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+
+
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br /><br />
+<br />
+    <!-- HTML -->
+
+
+  <p align="center" style="color: #FFF">Ao acessar fique clicando na tela sem parar para tocar a Rádio Live ou clique na bolinha em cima do play/pause &lt;3 Ouça 24h sem parar! - Oferecido por: ViniciusHP</p>
+
+    </body></html>
